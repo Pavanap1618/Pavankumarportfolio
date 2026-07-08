@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&display=swap');
+
+@import "tailwindcss";
+
+/* src/index.css */
+
+/* IMPORTANT: @import must be FIRST */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global Font */
+html,
+body,
+#root,
+* {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+@keyframes shineMove {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+   /* @keyframes goatFloat {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+@keyframes auraFloat {
+  0% {
+    transform: translateY(0px) scale(0.4);
+    opacity: 0;
+  }
+
+  20% {
+    opacity: 1;
+  }
+
+  50% {
+    transform: translateY(-80px) scale(1.5);
+    opacity: 0.8;
+  }
+
+  100% {
+    transform: translateY(-180px) scale(0.2);
+    opacity: 0;
+  }
+}
+@keyframes goatLetterFloat {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+@keyframes shineMove {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(1.03);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 1s ease forwards;
+} */
+
+@keyframes slowSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes reverseSpin {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: slowSpin 20s linear infinite;
+}
+
+.animate-spin-reverse {
+  animation: reverseSpin 28s linear infinite;
+}
+
+@keyframes heroEntry {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+    letter-spacing: 20px;
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+    letter-spacing: 4px;
+  }
+}
+
+.hero-name {
+  animation: heroEntry 0.8s ease forwards;
+}
